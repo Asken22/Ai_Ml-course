@@ -1,0 +1,32 @@
+function :
+   It is a predefined  thing which can me called again and again which can be reusable
+   Syntax:
+    def greeting():
+       print("Helllo World!")
+    -> Here it doesnot exist since we are only defining to use it we want to call it
+    greet()
+
+    what is indentation?
+      To be frank it a gap so that it is in the loop in while and for
+
+    passing variable to the function
+
+Answer for the tricky question
+ Output will be "Hello World!" because the second function definition overwrites the first one. In Python,
+  you cannot have two functions with the same name. The second definition will replace the first one, 
+  so when you call Greet(), it will execute the second function and print "Hello World!"
+
+definition with return:
+  Why return it is used to store the answer in the other variable bcz function want to be 
+  stored anywhere , so do that it will be useful. For Example: Check the program
+
+Local and Gobal Variable:
+  Local variable exist in the particyular area, within an fuction or condition
+  Gobal variable exist outside the condition or function . For Example : Refer the example
+
+Setting parameters in function:
+  Setting parameters help in transfeering the value to the function directly, without
+  setiing parameters it canot be achieved.For Example: Refer the examples
+
+Setting default value for the parmeters:
+  If we want to avoid error without getting parameters then try this .for example; Refer the

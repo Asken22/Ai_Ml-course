@@ -1,0 +1,29 @@
+iteration:
+  Repeating again and again example: Loop
+
+Loops:
+  for i in range, range strat from 0 
+  range(5) refers to 0,1,2,3,4
+  ex example
+  range can be like range(init number,ending number+1,difference)
+  defaulty init number=0,difference will be +1
+  ex: for complete range
+  for using list , and enumaerate (get index, value simutaneously)
+
+
+  while loop:
+
+  difference between for and while:
+   for 
+   you know how many time it runs 
+   always 
+   while
+   you know does not know how nany it runs
+   it need s something to add , like counter 
+   always depens on something to complete
+
+break and continue
+
+break to break the loop after condition statisfy for example:
+
+
