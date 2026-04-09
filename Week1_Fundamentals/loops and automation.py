@@ -56,8 +56,8 @@ for i in range(1,11):
     print(i) # it gives 1,3,5,7,9 bcz when i becomes even the loop will skip that iteration and continue with the next iteration
 
 #finding odd  and even number 
- O_number=[]
- E_number=[]
+O_number=[]
+E_number=[]
 for i in range(1,11):
     if i%2!=0:
         O_number.append(i)

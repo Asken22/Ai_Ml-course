@@ -1,0 +1,21 @@
+How to crete a normal file with pyton?
+   general file opening syntax:
+     file= open("Filename",mode)
+      diferrent modes
+        x-create
+        w- overwrite/create
+        a-append
+        r-read
+     file.read()/write(something)  
+     file.close
+what happened when we does not close?
+   it will be crashed , t is a serious issues , to avoid it we use block manager
+
+what is block manager?
+ It started with "with", and no need of close it automarically close ex:example
+      
+JSON Format?
+  it is a universal accepted format, it is little bit famila r to phyton dictionary
+  but the things is we write seperately any thing string,int,float, boolean should be enclose with '', if
+  it is boolean true and false must be small 
+  example

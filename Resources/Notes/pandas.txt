@@ -1,0 +1,13 @@
+creating series
+import pandas as pd 
+
+series=pd.Series([1,2,3,4,5,6])
+
+#defining index for each
+
+Series=pd.Series([1,2,3,4,5,6], index=[a,b,c,d,e,f])
+
+series can store data of different data but convert them into single data
+
+ex: 
+pd.Series(1,2,"data")  dtype: Object
